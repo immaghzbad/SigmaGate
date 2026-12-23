@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "enabled": true,
+  "versionName": "1.0.0",
+  "versionCode": 1,
+  "forced": true,
+  "exactVersion": true,
+  "checkIntervalHours": 12,
+  "notification": {
+    "enabled": true,
+    "title": "SigmaGate update available",
+    "text": "A new update has been released. Tap to install it."
+  },
+  "release": {
+    "title": "SigmaGate 1.0.0",
+    "notes": "Bug fixes and improvements.",
+    "publishedAt": "2026-12-23"
+  },
+  "apk": {
+    "arm64-v8a": {
+      "url": "https://github.com/immaghzbad/SigmaGate/releases/download/v1.0.0/SigmaGate-1.0.0-arm64-v8a.apk",
+      "fileName": "SigmaGate-1.0.0-arm64-v8a.apk",
+      "sizeBytes": 0,
+      "sha256": ""
+    },
+    "armeabi-v7a": {
+      "url": "https://github.com/immaghzbad/SigmaGate/releases/download/v1.0.0/SigmaGate-1.0.0-armeabi-v7a.apk",
+      "fileName": "SigmaGate-1.0.0-armeabi-v7a.apk",
+      "sizeBytes": 0,
+      "sha256": ""
+    },
+    "x86_64": {
+      "url": "https://github.com/immaghzbad/SigmaGate/releases/download/v1.0.0/SigmaGate-1.0.0-x86_64.apk",
+      "fileName": "SigmaGate-1.0.0-x86_64.apk",
+      "sizeBytes": 0,
+      "sha256": ""
+    },
+    "universal": {
+      "url": "https://github.com/immaghzbad/SigmaGate/releases/download/v1.0.0/SigmaGate-1.0.0-universal.apk",
+      "fileName": "SigmaGate-1.0.0-universal.apk",
+      "sizeBytes": 0,
+      "sha256": ""
+    }
+  }
+}
