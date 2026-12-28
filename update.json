@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "enabled": true,
-  "versionName": "1.0.0",
+  "versionName": "1.0.1",
   "versionCode": 1,
   "forced": true,
   "exactVersion": true,
@@ -12,34 +12,28 @@
     "text": "A new update has been released. Tap to install it."
   },
   "release": {
-    "title": "SigmaGate 1.0.0",
-    "notes": "Bug fixes and improvements.",
-    "publishedAt": "2026-12-23"
+    "title": "SigmaGate 1.0.1",
+    "notes": "Connection Doctor and Chain, ByeDPI, Outline, a new Home, Subscriptions and Settings, stronger privacy and security, and an English-only interface.",
+    "publishedAt": "2026-12-29"
   },
   "apk": {
     "arm64-v8a": {
-      "url": "https://github.com/immaghzbad/SigmaGate/releases/download/v1.0.0/SigmaGate-1.0.0-arm64-v8a.apk",
-      "fileName": "SigmaGate-1.0.0-arm64-v8a.apk",
-      "sizeBytes": 0,
-      "sha256": ""
+      "url": "https://github.com/immaghzbad/SigmaGate/releases/download/1.0.1/SigmaGate.1.0.1.arm64-v8a.apk",
+      "fileName": "SigmaGate.1.0.1.arm64-v8a.apk",
+      "sizeBytes": 65178014,
+      "sha256": "39ac90a84e23dfce75cfb74b326bc45a7f525c186fc715af16717416ac3df769"
     },
     "armeabi-v7a": {
-      "url": "https://github.com/immaghzbad/SigmaGate/releases/download/v1.0.0/SigmaGate-1.0.0-armeabi-v7a.apk",
-      "fileName": "SigmaGate-1.0.0-armeabi-v7a.apk",
-      "sizeBytes": 0,
-      "sha256": ""
-    },
-    "x86_64": {
-      "url": "https://github.com/immaghzbad/SigmaGate/releases/download/v1.0.0/SigmaGate-1.0.0-x86_64.apk",
-      "fileName": "SigmaGate-1.0.0-x86_64.apk",
-      "sizeBytes": 0,
-      "sha256": ""
+      "url": "https://github.com/immaghzbad/SigmaGate/releases/download/1.0.1/SigmaGate.1.0.1.armeabi-v7a.apk",
+      "fileName": "SigmaGate.1.0.1.armeabi-v7a.apk",
+      "sizeBytes": 65288626,
+      "sha256": "ce8fb7e75493b4dc06c8c188a9132736dfd346d0974a62afa33c9e7ce36e3d55"
     },
     "universal": {
-      "url": "https://github.com/immaghzbad/SigmaGate/releases/download/v1.0.0/SigmaGate-1.0.0-universal.apk",
-      "fileName": "SigmaGate-1.0.0-universal.apk",
-      "sizeBytes": 0,
-      "sha256": ""
+      "url": "https://github.com/immaghzbad/SigmaGate/releases/download/1.0.1/SigmaGate.1.0.1.universal.apk",
+      "fileName": "SigmaGate.1.0.1.universal.apk",
+      "sizeBytes": 127724923,
+      "sha256": "197f9b21d038b33ddf863906680f1d2ed4c8ab35545d7bcddd9e0f911357bac6"
     }
   }
 }
